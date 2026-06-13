@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "allowJs": false,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "types": ["node", "vitest/globals"],
+    "baseUrl": ".",
+    "paths": {
+      "@calb/ai": ["packages/ai/src/index.ts"],
+      "@calb/config": ["packages/config/src/index.ts"],
+      "@calb/core": ["packages/core/src/index.ts"],
+      "@calb/db": ["packages/db/src/index.ts"],
+      "@calb/storage": ["packages/storage/src/index.ts"]
+    }
+  },
+  "exclude": ["node_modules", "dist", "build", ".data"]
+}

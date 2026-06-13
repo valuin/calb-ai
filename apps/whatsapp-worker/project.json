@@ -1,0 +1,43 @@
+{
+  "name": "whatsapp-worker",
+  "root": "apps/whatsapp-worker",
+  "sourceRoot": "apps/whatsapp-worker/src",
+  "targets": {
+    "dev": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "pnpm --filter @calb/whatsapp-worker dev"
+      }
+    },
+    "build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "pnpm --filter @calb/whatsapp-worker build"
+      }
+    },
+    "typecheck": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "pnpm --filter @calb/whatsapp-worker typecheck"
+      }
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "pnpm --filter @calb/whatsapp-worker lint"
+      }
+    },
+    "lint:fix": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "pnpm --filter @calb/whatsapp-worker lint:fix"
+      }
+    },
+    "test": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "pnpm --filter @calb/whatsapp-worker test"
+      }
+    }
+  }
+}

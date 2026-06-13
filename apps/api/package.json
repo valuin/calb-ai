@@ -1,0 +1,24 @@
+{
+  "name": "@calb/api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json --noEmit",
+    "dev": "tsx watch src/index.ts",
+    "lint": "oxlint .",
+    "lint:fix": "oxlint . --fix",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@calb/ai": "workspace:*",
+    "@calb/config": "workspace:*",
+    "@calb/core": "workspace:*",
+    "@calb/db": "workspace:*",
+    "@calb/storage": "workspace:*",
+    "@hono/node-server": "^1.14.4",
+    "hono": "^4.8.2",
+    "zod": "^3.25.56"
+  }
+}

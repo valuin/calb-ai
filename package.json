@@ -1,0 +1,41 @@
+{
+  "name": "calb-ai",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:web": "nx dev web",
+    "dev:api": "nx dev api",
+    "dev:wa": "nx dev whatsapp-worker",
+    "db:generate": "pnpm --filter @calb/db db:generate",
+    "db:migrate": "pnpm --filter @calb/db db:migrate",
+    "db:seed": "pnpm --filter @calb/db db:seed",
+    "lint": "nx run-many -t lint",
+    "lint:fix": "nx run-many -t lint:fix",
+    "fmt": "oxfmt .",
+    "fmt:check": "oxfmt . --check",
+    "typecheck": "nx run-many -t typecheck",
+    "test": "nx run-many -t test",
+    "build": "nx run-many -t build",
+    "check": "pnpm fmt:check && pnpm lint && pnpm typecheck && pnpm test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "@vitejs/plugin-react": "^4.5.1",
+    "nx": "^21.2.1",
+    "oxfmt": "^0.54.0",
+    "oxlint": "^0.16.3",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.2.3"
+  },
+  "packageManager": "pnpm@10.0.0",
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "nx",
+      "protobufjs"
+    ]
+  }
+}

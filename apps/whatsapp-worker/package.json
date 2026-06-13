@@ -1,0 +1,29 @@
+{
+  "name": "@calb/whatsapp-worker",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json --noEmit",
+    "dev": "tsx watch src/index.ts",
+    "lint": "oxlint .",
+    "lint:fix": "oxlint . --fix",
+    "pairing-code": "tsx src/pairing-code.ts",
+    "qr-login": "tsx src/qr-login.ts",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@calb/ai": "workspace:*",
+    "@calb/config": "workspace:*",
+    "@calb/core": "workspace:*",
+    "@calb/db": "workspace:*",
+    "@calb/storage": "workspace:*",
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^6.7.18",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "@types/qrcode": "^1.5.5"
+  }
+}
